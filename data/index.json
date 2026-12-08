@@ -1,0 +1,50 @@
+{
+ "subjects": [
+  {
+   "id": "islamic",
+   "name": "التربية الإسلامية",
+   "color": "#00b8a9",
+   "file": "data/islamic.json"
+  },
+  {
+   "id": "arabic",
+   "name": "اللغة العربية",
+   "color": "#3b82f6",
+   "file": "data/arabic.json"
+  },
+  {
+   "id": "math",
+   "name": "الرياضيات",
+   "color": "#22c55e",
+   "file": "data/math.json"
+  },
+  {
+   "id": "science",
+   "name": "العلوم",
+   "color": "#f6a800",
+   "file": "data/science.json"
+  },
+  {
+   "id": "social",
+   "name": "الدراسات الاجتماعية",
+   "color": "#f97316",
+   "file": "data/social.json"
+  },
+  {
+   "id": "english",
+   "name": "اللغة الإنجليزية",
+   "color": "#a855f7",
+   "file": "data/english.json"
+  },
+  {
+   "id": "ict",
+   "name": "الحاسب الآلي (ICT)",
+   "color": "#ff5d8f",
+   "file": "data/ict.json"
+  }
+ ],
+ "books": [],
+ "exams": [],
+ "videos": [],
+ "external": []
+}
